@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Courtyard Cup cup mark">
+  <circle cx="100" cy="100" r="100" fill="#B8471A"/>
+  <circle cx="128" cy="108" r="18" fill="none" stroke="#F7F1E8" stroke-width="8"/>
+  <rect x="58" y="72" width="64" height="58" rx="18" fill="#F7F1E8"/>
+  <ellipse cx="90" cy="84" rx="22" ry="7" fill="#2C2118"/>
+</svg>
